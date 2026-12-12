@@ -1,0 +1,17 @@
+# Maven build files
+target/
+*.class
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# OS files
+.DS_Store
+Thumbs.db
